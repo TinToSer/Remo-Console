@@ -128,7 +128,7 @@ namespace RemoConsole
         {
             if (!IsLive)
             {
-                if (ReachMs >= 0) return Color.FromArgb(150, Theme.Ok);
+                // Static cards have no session: never green. Reachability is shown in the tooltip only.
                 if (ReachMs == -1) return Color.FromArgb(170, Theme.Bad);
                 return Theme.Dim;
             }
